@@ -1,0 +1,22 @@
+{
+  "name": "ai-content-summarizer",
+  "version": "1.0.0",
+  "description": "Chrome extension for summarizing web content using Gemini AI",
+  "scripts": {
+    "build": "echo 'Building extension...' && echo 'Copy all files to dist/ directory for production'",
+    "test": "echo 'Run extension tests'",
+    "lint": "echo 'Run linting on JavaScript files'",
+    "package": "echo 'Create .crx package file'",
+    "dev": "echo 'Development mode - load unpacked extension'"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "chrome-extension",
+    "ai",
+    "summarization",
+    "gemini",
+    "content-extraction"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
